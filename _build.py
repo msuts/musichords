@@ -1,13 +1,22 @@
 """Build the MusiChords HTML pages from the plain-text files in _content/.
 
-    python _build.py          rebuild index.html and every artist page
-    python _build.py --check  change nothing; exit 1 if any page is out of date
+    python _build.py              write index.html and every artist page, so
+                                  you can preview the site by opening
+                                  index.html in a browser
+    python _build.py --check      report problems only; write nothing
+    python _build.py --site DIR   write the pages, then copy the public site
+                                  into DIR (what the deploy workflow does)
 
-Only the .html pages are generated. The chord charts (chords/**/*.txt) are
-published as they are and this script never touches them.
+Only the .html pages are generated, and they are not committed to git
+(see .gitignore): GitHub Actions builds them on every push. The chord charts
+(chords/**/*.txt) are published as they are and this script never touches
+them.
 
-Files whose names start with "_" (this script, _content/) are skipped by
-GitHub Pages, so they never appear on the live site.
+THE PUBLIC SITE
+---------------
+--site copies exactly these into DIR: index.html, styles.css, CNAME,
+LICENSE, and everything under chords/ (artist pages and charts). Nothing
+else is published: not this script, _content/, README.md or .github/.
 
 CONTENT FORMAT
 --------------
@@ -44,12 +53,13 @@ _content/index.txt becomes index.html
 
 CHECKS
 ------
-Every build reports song links that point to a missing file (and then exits
-with status 1, after writing the pages) and chord .txt files that no page
-links to.
+Every build reports song links that point to a missing file (BROKEN; the
+build exits with status 1 and --site publishes nothing) and chord .txt files
+that no page links to (UNLINKED; a warning only).
 """
 
 import os
+import shutil
 import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -58,6 +68,8 @@ CONTENT = os.path.join(ROOT, '_content')
 ARTIST_KEYS = {'title', 'heading', 'description'}
 INDEX_KEYS = {'title', 'description'}
 INDEX_SECTIONS = ['Welcome', 'Latest Updates', 'Artists', 'Links']
+SITE_ROOT_FILES = ['index.html', 'styles.css', 'CNAME', 'LICENSE']
+REQUIRED_ROOT_FILES = ['index.html', 'styles.css', 'CNAME']
 
 
 class ContentError(Exception):
@@ -273,40 +285,103 @@ def build():
     return pages, problems
 
 
+def assemble_site(out, pages):
+    """Copy the public files into `out`, then check the result."""
+    out = os.path.abspath(out)
+    if os.path.exists(out) and os.listdir(out):
+        raise ContentError(f'{out} already exists and is not empty; remove it first')
+    copied = []
+    for name in SITE_ROOT_FILES:
+        src = os.path.join(ROOT, name)
+        if os.path.isfile(src):
+            copied.append(name)
+    chords = os.path.join(ROOT, 'chords')
+    for dirpath, dirnames, files in os.walk(chords):
+        dirnames[:] = sorted(d for d in dirnames if not d.startswith(('_', '.')))
+        for f in sorted(files):
+            if not f.startswith(('_', '.')):
+                copied.append(rel(os.path.join(dirpath, f)))
+    for name in copied:
+        dest = os.path.join(out, *name.split('/'))
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
+        shutil.copy2(os.path.join(ROOT, *name.split('/')), dest)
+
+    # Check the result, so a mistake fails the deploy instead of the site.
+    errors = []
+    for name in REQUIRED_ROOT_FILES:
+        if not os.path.isfile(os.path.join(out, name)):
+            errors.append(f'{name} is missing from the site')
+    for page in pages:
+        if not os.path.isfile(os.path.join(out, rel(page))):
+            errors.append(f'{rel(page)} is missing from the site')
+    charts = 0
+    for dirpath, dirnames, files in os.walk(chords):
+        for f in files:
+            if f.endswith('.txt'):
+                charts += 1
+                if not os.path.isfile(os.path.join(out, os.path.relpath(dirpath, ROOT), f)):
+                    errors.append(f'{rel(os.path.join(dirpath, f))} is missing from the site')
+    for dirpath, dirnames, files in os.walk(out):
+        for name in dirnames + files:
+            if name.startswith(('_', '.')):
+                errors.append(f'{os.path.relpath(os.path.join(dirpath, name), out)} '
+                              'should not be published')
+    if errors:
+        raise ContentError('site check failed:\n  ' + '\n  '.join(errors))
+    print(f'Site: {len(copied)} files ({len(pages)} pages, {charts} charts) in {out}')
+
+
 def main(argv):
     check = '--check' in argv
+    site = None
+    if '--site' in argv:
+        i = argv.index('--site')
+        if i + 1 >= len(argv):
+            print('ERROR  --site needs a folder name', file=sys.stderr)
+            return 2
+        site = argv[i + 1]
     try:
         pages, problems = build()
     except ContentError as e:
         print(f'ERROR  {e}', file=sys.stderr)
         return 2
 
-    stale = []
+    for p in problems:
+        print(p)
+    if any(p.startswith('BROKEN') for p in problems):
+        print('Build stopped: fix the BROKEN lines above.', file=sys.stderr)
+        if not check:
+            write_pages(pages)
+        return 1
+    if check:
+        print(f'No problems found in {len(pages)} pages.')
+        return 0
+
+    written = write_pages(pages)
+    print(f'Wrote {written} of {len(pages)} pages.' if written else
+          f'All {len(pages)} pages already up to date.')
+    if site:
+        try:
+            assemble_site(site, pages)
+        except ContentError as e:
+            print(f'ERROR  {e}', file=sys.stderr)
+            return 3
+    return 0
+
+
+def write_pages(pages):
+    written = 0
     for path, text in pages.items():
         old = None
         if os.path.exists(path):
             with open(path, encoding='utf-8') as f:
                 old = f.read()
         if old != text:
-            stale.append(os.path.relpath(path, ROOT))
-            if not check:
-                os.makedirs(os.path.dirname(path), exist_ok=True)
-                with open(path, 'w', encoding='utf-8', newline='\n') as f:
-                    f.write(text)
-
-    for p in problems:
-        print(p)
-    if check:
-        for s in stale:
-            print(f'OUT OF DATE  {s}')
-        print('All pages up to date.' if not stale else
-              f'{len(stale)} page(s) out of date: run python _build.py')
-    else:
-        print(f'Wrote {len(stale)} of {len(pages)} pages.' if stale else
-              f'All {len(pages)} pages already up to date.')
-
-    broken = any(p.startswith('BROKEN') for p in problems)
-    return 1 if (broken or (check and stale)) else 0
+            written += 1
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            with open(path, 'w', encoding='utf-8', newline='\n') as f:
+                f.write(text)
+    return written
 
 
 if __name__ == '__main__':
