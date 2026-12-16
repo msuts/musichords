@@ -1,6 +1,5 @@
 title: The Beach Boys
 description: Explore chord charts for The Beach Boys songs. Find chords for Today, Pet Sounds, The Beach Boys Love You, Adult/Child, MIU Album, and more.
-spacing: 2
 
 ## Today
 In the Back of My Mind | today/in-the-back-of-my-mind.txt
@@ -15,6 +14,7 @@ Good Time | love-you/good-time.txt
 Honkin' Down the Highway | love-you/honkin-down-the-highway.txt
 I'll Bet He's Nice | love-you/ill-bet-hes-nice.txt
 I Wanna Pick You Up | love-you/i-wanna-pick-you-up.txt
+Johnny Carson | love-you/johnny-carson.txt
 Let's Put Our Hearts Together | love-you/lets-put-our-hearts-together.txt
 Let Us Go On This Way | love-you/let-us-go-on-this-way.txt
 Love Is a Woman | love-you/love-is-a-woman.txt

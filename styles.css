@@ -63,3 +63,12 @@ h1 {
     flex-wrap: wrap; /* Wrap columns to the next line if they don't fit */
     justify-content: space-between; /* Distribute space between columns */
 }
+
+/* Gap above "Back to Homepage" on artist pages: the height of two
+   blank lines. Padding rather than margin, so the gap does not merge
+   with the margin under the song list. 2.3em is the fallback for
+   browsers that do not know the lh unit. */
+.back-button {
+    padding-top: 2.3em;
+    padding-top: 2lh;
+}

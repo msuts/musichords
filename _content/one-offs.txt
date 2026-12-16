@@ -1,6 +1,5 @@
 title: One-Offs
 description: Explore chord charts for various songs, including Adele's Can't Let Go, Eric Clapton's Tears in Heaven, and more.
-spacing: 2
 
 Adele - Can't Let Go | adele-cant-let-go.txt
 Eric Clapton - Tears in Heaven | eric-clapton-tears-in-heaven.txt
@@ -10,3 +9,4 @@ The Isley Brothers - Between the Sheets | isley-brothers-between-the-sheets.txt
 The Postal Service - Such Great Heights | postal-service-such-great-heights.txt
 Relient K - Savannah | relient-k-savannah.txt
 The Scene Aesthetic - Red Rover | scene-aesthetic-red-rover.txt
+SpongeBob SquarePants - Greasy Spoon | greasy-spoon.txt

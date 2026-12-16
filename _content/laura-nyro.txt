@@ -1,6 +1,5 @@
 title: Laura Nyro
 description: Explore chord charts for songs by Laura Nyro, including tracks from albums such as 'Christmas and the Beads of Sweat' and 'More Than a New Discovery'.
-spacing: 2
 
 ## Christmas and the Beads of Sweat
 Up On the Roof | christmas-and-the-beads-of-sweat/up-on-the-roof.txt

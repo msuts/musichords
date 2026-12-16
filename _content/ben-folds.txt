@@ -1,6 +1,5 @@
 title: Ben Folds
 description: Explore chord charts for various songs by Ben Folds, including selections from Ben Folds Five, Lonely Avenue, Naked Baby Photos, and more.
-spacing: 2
 
 ## Ben Folds Five
 Boxing | ben-folds-five/boxing.txt
@@ -81,6 +80,7 @@ Baby Rabbits | misc/baby-rabbits.txt
 Breakup at the Food Court | misc/breakup-at-the-food-court.txt
 Guilty | misc/guilty.txt
 Half Asleep | misc/half-asleep.txt
+Misirlou | misc/misirlou.txt
 Radio Jingles for Tokyo's Inter-FM | misc/radio-jingles-for-tokyos-inter-fm.txt
 Sherwood Forest | misc/sherwood-forest.txt
 Silver Street | misc/silver-street.txt

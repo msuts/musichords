@@ -1,6 +1,5 @@
 title: Christmas Songs
 description: Explore chord charts for popular Christmas songs including 'Baby It's Cold Outside' by Frank Loesser and 'Christmastime Is Here' by Vince Guaraldi Trio.
-spacing: 1
 
 Chris Farren - I'm Not Ready for Christmas | im-not-ready-for-christmas.txt
 Frank Loesser - Baby It's Cold Outside | baby-its-cold-outside.txt

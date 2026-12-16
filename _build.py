@@ -20,7 +20,6 @@ _content/<slug>.txt becomes chords/<slug>/<slug>.html
     title: Ben Folds                  browser tab: "MusiChords - Ben Folds"
     heading: Ben Folds                optional, the big heading (default: title)
     description: Explore chord ...    the meta description
-    spacing: 2                        <br> tags before "Back to Homepage"
 
     ## Ben Folds Five                 an album column
     Boxing | ben-folds-five/boxing.txt
@@ -56,7 +55,7 @@ import sys
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CONTENT = os.path.join(ROOT, '_content')
 
-ARTIST_KEYS = {'title', 'heading', 'description', 'spacing'}
+ARTIST_KEYS = {'title', 'heading', 'description'}
 INDEX_KEYS = {'title', 'description'}
 INDEX_SECTIONS = ['Welcome', 'Latest Updates', 'Artists', 'Links']
 
@@ -134,11 +133,6 @@ def artist_page(slug, header, sections, problems):
     for key in ('title', 'description'):
         if key not in header:
             raise ContentError(f'{name}: missing "{key}:" line')
-    try:
-        spacing = int(header.get('spacing', '2'))
-    except ValueError:
-        raise ContentError(f'{name}: spacing must be a number')
-
     folder = os.path.join(ROOT, 'chords', slug)
     linked = set()
 
@@ -181,7 +175,6 @@ def artist_page(slug, header, sections, problems):
         f'        <h2>{header.get("heading", header["title"])}</h2>\n'
         '\n'
         + ''.join(body)
-        + ('        ' + '<br>' * spacing + '\n' if spacing else '')
         + '\n'
         '        <div class="back-button">\n'
         '            <a href="../../index.html">Back to Homepage</a>\n'

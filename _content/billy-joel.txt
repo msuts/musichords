@@ -1,6 +1,5 @@
 title: Billy Joel
 description: Explore chord charts for various songs by Billy Joel, including selections from 52nd Street, Cold Spring Harbor, Storm Front, The Stranger, Turnstiles, and more.
-spacing: 0
 
 ## 52nd Street
 My Life | 52nd-street/my-life.txt
