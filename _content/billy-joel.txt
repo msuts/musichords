@@ -1,0 +1,26 @@
+title: Billy Joel
+description: Explore chord charts for various songs by Billy Joel, including selections from 52nd Street, Cold Spring Harbor, Storm Front, The Stranger, Turnstiles, and more.
+spacing: 0
+
+## 52nd Street
+My Life | 52nd-street/my-life.txt
+Zanzibar | 52nd-street/zanzibar.txt
+
+## Cold Spring Harbor
+Falling of the Rain | cold-spring-harbor/falling-of-the-rain.txt
+
+## Glass Houses
+Sleeping with the Television On | glass-houses/sleeping-with-the-television-on.txt
+
+## Storm Front
+And So It Goes | storm-front/and-so-it-goes.txt
+
+## The Stranger
+Vienna (intro only) | stranger/vienna.txt
+
+## Turnstiles
+I've Loved These Days (intro only) | turnstiles/ive-loved-these-days.txt
+Prelude/Angry Young Man (intro only) | turnstiles/prelude-angry-young-man.txt
+
+## Miscellaneous
+Turn the Lights Back On (incomplete) | misc/turn-the-lights-back-on.txt

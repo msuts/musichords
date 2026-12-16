@@ -1,0 +1,7 @@
+title: Donald Fagen
+description: Explore chord charts for songs by Donald Fagen, including tracks from 'The Nightfly' album such as 'Green Flower Street' and 'Maxine'.
+spacing: 0
+
+## The Nightfly
+Green Flower Street | the-nightfly/green-flower-street.txt
+Maxine | the-nightfly/maxine.txt

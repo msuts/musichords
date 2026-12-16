@@ -1,0 +1,28 @@
+title: MusiChords - Your Ultimate Source for Chord Charts
+description: Find chords for various artists' songs. Transcribed by ear for accuracy.
+
+## Welcome
+Welcome to MusiChords! Here you can find chords for various artists' songs.
+I transcribe all chord charts by ear.
+
+## Latest Updates
+Added chord charts from the new Ben Folds Christmas album, <i>Sleigher</i>.
+
+## Artists
+The Beach Boys | beach-boys
+Ben Folds | ben-folds
+Billy Joel | billy-joel
+Brian Wilson (solo) | brian-wilson
+Donald Fagen | donald-fagen
+Elton John | elton-john
+Laura Nyro | laura-nyro
+Michael Jackson | michael-jackson
+Paul McCartney (solo and Wings) | paul-mccartney
+Paul Simon (solo) | paul-simon
+-
+Christmas Songs | christmas
+One-Offs | one-offs
+
+## Links
+Instagram | https://www.instagram.com/msuts
+Main Site | https://www.mikesutter.top/

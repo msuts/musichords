@@ -1,0 +1,87 @@
+title: Ben Folds
+description: Explore chord charts for various songs by Ben Folds, including selections from Ben Folds Five, Lonely Avenue, Naked Baby Photos, and more.
+spacing: 2
+
+## Ben Folds Five
+Boxing | ben-folds-five/boxing.txt
+Jackson Cannery | ben-folds-five/jackson-cannery.txt
+Philosophy | ben-folds-five/philosophy.txt
+Underground | ben-folds-five/underground.txt
+
+## Lonely Avenue
+Password | lonely-avenue/password.txt
+
+## Naked Baby Photos
+Bad Idea | naked-baby-photos/bad-idea.txt
+Emaline | naked-baby-photos/emaline.txt
+
+## Rockin' the Suburbs
+Annie Waits | rockin-the-suburbs/annie-waits.txt
+
+## Songs for Silverman
+Landed (intro only) | songs-for-silverman/landed-intro.txt
+
+## So There
+Capable of Anything | so-there/capable-of-anything.txt
+I'm Not the Man | so-there/im-not-the-man.txt
+Long Way to Go | so-there/long-way-to-go.txt
+Not a Fan | so-there/not-a-fan.txt
+Phone in a Pool | so-there/phone-in-a-pool.txt
+So There | so-there/so-there.txt
+Yes Man | so-there/yes-man.txt
+
+## Sound of the Life
+Erase Me | sound-of-the-life-of-the-mind/erase-me.txt
+Hold That Thought | sound-of-the-life-of-the-mind/hold-that-thought.txt
+On Being Frank | sound-of-the-life-of-the-mind/on-being-frank.txt
+Thank You For Breaking My Heart | sound-of-the-life-of-the-mind/thank-you-for-breaking-my-heart.txt
+
+## The Bens
+Bruised | the-bens/bruised.txt
+
+## Reinhold Messner
+Don't Change Your Plans | the-unauthorized-biography-of-reinhold-messner/dont-change-your-plans.txt
+Hospital Song | the-unauthorized-biography-of-reinhold-messner/hospital-song.txt
+Lullabye | the-unauthorized-biography-of-reinhold-messner/lullabye.txt
+Magic | the-unauthorized-biography-of-reinhold-messner/magic.txt
+Narcolepsy | the-unauthorized-biography-of-reinhold-messner/narcolepsy.txt
+
+## Way to Normal
+Brainwascht | way-to-normal/brainwascht.txt
+Cologne | way-to-normal/cologne.txt
+Dr. Yang | way-to-normal/dr-yang.txt
+Effington (solo only) | way-to-normal/effington-solo.txt
+
+## Whatever and Ever Amen
+Cigarette | whatever-and-ever-amen/cigarette.txt
+One Angry Dwarf and 200 Solemn Faces | whatever-and-ever-amen/one-angry-dwarf.txt
+Song for the Dumped | whatever-and-ever-amen/song-for-the-dumped.txt
+
+## What Matters Most
+Back to Anonymous | what-matters-most/back-to-anonymous.txt
+But Wait, There's More | what-matters-most/but-wait-theres-more.txt
+Clouds with Ellipses | what-matters-most/clouds-with-ellipses.txt
+Exhausting Lover | what-matters-most/exhausting-lover.txt
+Fragile | what-matters-most/fragile.txt
+Kristine from the 7th Grade | what-matters-most/kristine-from-the-7th-grade.txt
+Moments | what-matters-most/moments.txt
+Paddleboat Breakup | what-matters-most/paddleboat-breakup.txt
+What Matters Most | what-matters-most/what-matters-most.txt
+Winslow Gardens | what-matters-most/winslow-gardens.txt
+
+## Sleigher
+Christmas Time Rhyme | sleigher/christmas-time-rhyme.txt
+Me and Maurice | sleigher/me-and-maurice.txt
+Sleepwalking Through Christmas | sleigher/sleepwalking-through-christmas.txt
+We Could Have This | sleigher/we-could-have-this.txt
+
+## Miscellaneous
+Life in Tokyo | misc/life-in-tokyo.txt
+Baby Rabbits | misc/baby-rabbits.txt
+Breakup at the Food Court | misc/breakup-at-the-food-court.txt
+Guilty | misc/guilty.txt
+Half Asleep | misc/half-asleep.txt
+Radio Jingles for Tokyo's Inter-FM | misc/radio-jingles-for-tokyos-inter-fm.txt
+Sherwood Forest | misc/sherwood-forest.txt
+Silver Street | misc/silver-street.txt
+Stumblin' Home Winter Blues | misc/stumblin-home-winter-blues.txt

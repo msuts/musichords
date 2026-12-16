@@ -1,0 +1,6 @@
+title: Brian Wilson
+description: Explore chord charts for songs by Brian Wilson, including selections from the album 'Brian Wilson Reimagines Gershwin'
+spacing: 0
+
+## Brian Wilson Reimagines Gershwin
+The Like in I Love You | brian-wilson-reimagines-gershwin/the-like-in-i-love-you.txt

@@ -1,0 +1,9 @@
+title: Paul McCartney
+heading: Paul McCartney (Solo and Wings)
+description: Explore chord charts for Paul McCartney's solo and Wings songs, including tracks like 'Central Park,' 'Suicide,' and 'Two Fingers'.
+spacing: 2
+
+## Miscellaneous
+Central Park | misc/central-park.txt
+Suicide | misc/suicide.txt
+Two Fingers | misc/two-fingers.txt

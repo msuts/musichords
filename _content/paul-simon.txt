@@ -1,0 +1,10 @@
+title: Paul Simon
+heading: Paul Simon (solo)
+description: Explore chord charts for Paul Simon's solo songs, including 'Still Crazy After All These Years' and 'Something So Right'.
+spacing: 2
+
+## Still Crazy After All These Years
+Still Crazy After All These Years | still-crazy-after-all-these-years/still-crazy-after-all-these-years.txt
+
+## There Goes Rhymin' Simon
+Something So Right | there-goes-rhymin-simon/something-so-right.txt

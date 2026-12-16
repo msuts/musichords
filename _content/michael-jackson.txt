@@ -1,0 +1,6 @@
+title: Michael Jackson
+description: Explore chord charts for songs by Michael Jackson, including tracks from 'Thriller.'
+spacing: 1
+
+## Thriller
+The Lady in My Life | thriller/the-lady-in-my-life.txt
